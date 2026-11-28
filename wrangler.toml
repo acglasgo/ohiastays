@@ -5,3 +5,7 @@ compatibility_date = "2026-11-01"
 [assets]
 directory = "./sites"
 binding = "ASSETS"
+
+# Preview builds for non-main branches (PRs). Empty is fine: assets and
+# compatibility settings stay at the top level.
+[previews]
