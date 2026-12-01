@@ -5,6 +5,7 @@ const HOST_TO_FOLDER = {
   "chelan.ohiastays.com": "chelan",
   "austin.ohiastays.com": "austin",
   "thegorge.ohiastays.com": "thegorge",
+  "stay.ohiastays.com": "stay",
 };
 
 export default {
