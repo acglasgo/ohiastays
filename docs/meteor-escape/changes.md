@@ -21,3 +21,9 @@
 - The hidden default house-rules text also lost the $100 pet fee line; the new rules are now the saved default (Airbnb and Direct use it), and Vrbo keeps its own override without the fee line.
 - Airbnb "Guest access" wording left as is, by the host's decision (it is a duplex and guests can access the entire unit).
 - The Canva edit link was restricted by the host.
+
+## Direct booking page (2026-12-09)
+- Added https://stay.ohiastays.com/meteorescape/ (Urban Loft theme, Hospitable direct-booking widget, 16 owner photos from the 2026 update and delivery sets, own-hosted images in `images/`).
+- Photos left out on purpose: exterior shots that show the house number (delivery 23, 24, 25).
+- Homepage card on stay.ohiastays.com now links to the page; sitemap.xml has the new URL.
+- Reviews on the page are 6 of the 19 Airbnb reviews (all real, trimmed at sentence ends only); the displayed 4.68 rating covers all 19.
